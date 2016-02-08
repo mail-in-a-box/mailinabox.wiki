@@ -39,3 +39,7 @@ These TLDs are not working with an Mail-in-a-Box Standard-Setup because of Names
 Our Informations about these Domains are not sufficient. 
 
 * .adult.ht
+
+### Source
+
+Informations about these Domains are researched with the Reseller-Database of the **united-domains AG** in Starnberg, Germany. I do not guarantee for the correctness or timeliness of the information.
