@@ -1,6 +1,6 @@
 _**This list is currently under heavy development. I will update very soon!**_
 
-Some Domains are not working with Mail-in-a-Box's Standard Setup. This is because some TLD registrie check, whether the two demanded nameservers have different IPs at different locations. This is not provided in Mail-in-a-Box. For that reason, you may have trouble to setup Mail-in-a-Box with the following TLDs:
+Some Domains are not working with Mail-in-a-Box's Standard Setup. This is because some TLD registries check, whether the two demanded nameservers have different IPs at different locations. This is not provided in Mail-in-a-Box. For that reason, you may have trouble to setup Mail-in-a-Box with the following TLDs:
 
 * 
 
