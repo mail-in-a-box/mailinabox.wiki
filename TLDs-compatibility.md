@@ -29,4 +29,4 @@ The following TLD's have some Problems (no IPv6 Support or missing DNSSec). Howe
 
 Problems by finding out Information:
 
-*.adult.ht
+* .adult.ht
