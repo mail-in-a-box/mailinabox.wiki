@@ -1,6 +1,6 @@
 _**This list is currently under heavy development. I will update very soon!**_
 
-Some Domains are not working with Mail-in-a-Box's Standard Setup. This is because some TLD registries check, whether the two demanded nameservers have different IPs at different locations. This is not provided in Mail-in-a-Box. For that reason, you may have trouble to setup Mail-in-a-Box with the following TLDs:
+Some Domains are not working with Mail-in-a-Box's Standard Setup. This is because some TLD registries check, whether the two demanded nameservers have different IPs at different locations or because they are not providing DNSSec. Whether DNSSec is optional, Domains with nameserver-check will not work with Mail-in-a-Box. If you still want to use such a TLD for your Mail-in-a-Box setup, you will need advanced knowledge, and a secondary or external nameserver. So check your Domains TLD first!
 
 ### Recommended 
 These TLDs were tested and work with all Mail-in-a-Box Features like DNSSec/DANE and single-nameserver.
@@ -8,7 +8,7 @@ These TLDs were tested and work with all Mail-in-a-Box Features like DNSSec/DANE
 * ...
 
 ### Superficially examined
-These TLDs were checked for Mail-in-a-Box requirements. However - they were not tested!
+These TLDs were checked for Mail-in-a-Box requirements. _However - they were not tested. Be careful - and be free to report us!_
 
 * `.academy` (2 Nameservers; No Nameserver-Check; IPv6; IDN; DNSSec)
 * `.accountant` (2 Nameservers; No Nameserver-Check; IPv6; IDN; DNSSec)
@@ -18,7 +18,7 @@ These TLDs were checked for Mail-in-a-Box requirements. However - they were not 
 * `.ae.org` (2 Nameservers; No Nameserver-Check; IPv6; IDN; DNSSec)
 
 ### Limited useable
-These TLDs should work with Mail-in-a-Box but can have some problems with Features like DNSSec/DANE.
+These TLDs should work with Mail-in-a-Box but you may have some problems with features like DNSSec/DANE. _However - they were not tested. Be careful - and be free to report us!_
 
 * `.aaa.pro` (2 Nameservers; No Nameserver-Check; No IPv6; No IDN; No DNSSec)
 * `.ac` (2 Nameservers; No Nameserver-Check; No IPv6; IDN; No DNSSec)
@@ -31,12 +31,13 @@ These TLDs should work with Mail-in-a-Box but can have some problems with Featur
 * `.ag` (0 Nameservers; No Nameserver-Check; No IPv6; No IDN; No DNSSec)
 
 ### Not useable
-These TLDs are not working with an Mail-in-a-Box Standard-Setup because of Nameserver-Checks. However - you can still use external Nameservers for these Domains. But this is only for Users with advanced knowledge.
+These TLDs are not working with an Mail-in-a-Box Standard-Setup because of Nameserver-Checks. However - you can still use secondary or external Nameservers for these TLDs. But this is only for users with advanced knowledge.
+_Keep in mind, that they were not tested. Be careful - and be free to report us!_
 
 *
 
 ### Investigating
-Our Informations about these Domains are not sufficient. 
+Our Informations about these Domains are not sufficient. _Be careful - and be free to report us!_
 
 * `.adult.ht`
 
