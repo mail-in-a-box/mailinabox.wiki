@@ -40,6 +40,6 @@ Our Informations about these Domains are not sufficient.
 
 * .adult.ht
 
-### Source
+### Origin
 
-Informations about these Domains are researched with the Reseller-Database of the **united-domains AG** in Starnberg, Germany. I do not guarantee for the correctness or timeliness of the information.
+Informations about these Domains are researched with the Reseller-Database of the **[united-domains AG](https://united-domains.de)** in Starnberg, Germany. I do not guarantee for the correctness or timeliness of the information.
