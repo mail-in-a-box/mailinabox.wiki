@@ -18,7 +18,7 @@ These TLDs were checked for Mail-in-a-Box requirements. However - they were not 
 * .ae.org (2 Nameservers; No Nameserver-Check; IPv6; IDN; DNSSec)
 
 ### Limited useable
-These TLDs work with Mail-in-a-Box but can have some problems with Features like DNSSec/DANE.
+These TLDs should work with Mail-in-a-Box but can have some problems with Features like DNSSec/DANE.
 
 * .aaa.pro (2 Nameservers; No Nameserver-Check; No IPv6; No IDN; No DNSSec)
 * .ac (2 Nameservers; No Nameserver-Check; No IPv6; IDN; No DNSSec)
