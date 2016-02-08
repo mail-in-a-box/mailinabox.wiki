@@ -4,7 +4,7 @@ Some Domains are not working with Mail-in-a-Box's Standard Setup. This is becaus
 
 * 
 
-The following TLD's should work fine (but are not tested yet):
+### The following TLD's should work fine (but are not tested yet):
 
 * .academy (2 Nameservers; No Nameserver-Check; IPv6; IDN; DNSSec)
 * .accountant (2 Nameservers; No Nameserver-Check; IPv6; IDN; DNSSec)
@@ -15,7 +15,7 @@ The following TLD's should work fine (but are not tested yet):
 
 
 
-The following TLD's have some Problems (no IPv6 Support or missing DNSSec). However - you can give them a try:
+### The following TLD's have some Problems (no IPv6 Support or missing DNSSec). However - you can give them a try:
 
 * .aaa.pro (2 Nameservers; No Nameserver-Check; No IPv6; No IDN; No DNSSec)
 * .ac (2 Nameservers; No Nameserver-Check; No IPv6; IDN; No DNSSec)
